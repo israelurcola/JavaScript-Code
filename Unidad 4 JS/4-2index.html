@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="4-2-MetodosModificacion.css">
+    <meta name="titulo que se ve en la descripcion del buscador" content="lo mismo">
+    <script  defer src="4-2-MetodosModificacion.js"></script><!-- aca se pone la ruta del JAVA SCRIPT-->
+    <!-- si usas la etiqueta defer te carga todo   el script-->
+     <!-- async tambien se puede usar pero no es recomendable -->
+
+    <title>Metodos y Modificacion  </title>
+</head>
+<body>
+    <header>
+        <h1>Métodos de Modificación</h1>
+        <nav> </nav>
+    </header>
+    <main>
+        <section>
+            <div class="Metodos">
+                <h2>Los arrays son estructuras de datos fundamentales en JavaScript, 
+                    utilizadas para almacenar colecciones de elementos. A continuación, 
+                    exploramos cuatro métodos esenciales para manipular 
+                    arrays: push, pop, shift, y unshift, acompañados de ejemplos prácticos
+                    para cada uno.</h2>
+            </div>
+            <div class="metodoPush">
+                <h2 class="metodo">Metodo Push</h2>
+                <p>El método push añade uno o más elementos al final de un array. Este método 
+                    modifica el array original y devuelve la nueva longitud del array.</p>
+                    <p>let frutas = ['manzana', 'banana'];<br>
+                    frutas.push('naranja');<br>
+                    console.log(frutas);  // Salida: ['manzana', 'banana', 'naranja']
+                </p>
+            </div>
+            <div class="pop">
+                <h2 class="metodo">Metodo PoP</h2>
+                <P class="parrafo">El método pop elimina el último elemento de un array y lo devuelve.<br>
+                Este método cambia la longitud del array. <br>
+                <br>let frutas = ['manzana', 'banana', 'naranja'];
+                <br>let frutaEliminada = frutas.pop();
+                <br>console.log(frutaEliminada);  // Salida: 'naranja'
+                <br>console.log(frutas);  // Salida: ['manzana', 'banana']  
+                </P>    
+            </div>
+            <div class="shift">
+                <h2 class="metodo">Metodo shift</h2>
+                <p class="parrafo">
+                    <br>El método shift elimina el primer elemento del array 
+                    <br>y lo devuelve, desplazando todos los elementos restantes a 
+                    <br>una posición inferior. <br>
+                    Ejemplo:
+                    <br>let frutas = ['manzana', 'banana', 'naranja'];
+                    <br>let primeraFruta = frutas.shift();
+                    <br>console.log(primeraFruta);  // Salida: 'manzana'
+                    <br>console.log(frutas);  // Salida: ['banana', 'naranja']
+                </p>
+            </div>
+            <div class="unshift">
+                <h2 class="metodo">Metodo UnShift</h2>
+                <p class="parrafo">
+                    <br>El método unshift añade uno o más elementos al inicio 
+                    <br>del array y devuelve la nueva longitud del array.
+                    <br>Ejemplo:
+                    <br>let frutas = ['banana', 'naranja'];
+                    <br>frutas.unshift('manzana');
+                    <br>console.log(frutas);  // Salida: ['manzana', 'banana', 'naranja']
+                </p>
+            </div>
+
+        </section>
+        <section class="busqueda">
+            <h2>Métodos de Búsqueda</h2>
+            <div class="indexof">
+                <h2 class="metodo">Método indexOf</h2>
+                <p class="parrafo">
+                    El método indexOf devuelve el primer índice en el que se puede encontrar un 
+                    <br>elemento dado en el array, o -1 si el elemento no está presente. Es útil para 
+                    <br>localizar la posición exacta de un elemento y es sensible a tipos de datos, 
+                    <br>es decir, diferencia entre números, strings, etc.
+                    <br>Ejemplo:
+                    <br>let nombres = ['Ana', 'Juan', 'Carlos', 'Marta'];
+                    <br>let indice = nombres.indexOf('Carlos');
+                    <br>console.log(indice);  // Salida: 2
+                </p>
+            </div>
+            <div class="includes">
+                <h2 class="metodo">Método includes</h2>
+                <p class="parrafo"> 
+                    El método includes determina si un array contiene un determinado elemento, 
+                    <br>retornando true o false según corresponda. Este método no proporciona la 
+                    <br>posición del elemento, sino solo la confirmación de su existencia, lo que 
+                    <br>lo hace ideal para condiciones y verificaciones rápidas.
+                    <br>Ejemplo:
+                    <br>let frutas = ['manzana', 'naranja', 'banana'];
+                    <br>let contiene = frutas.includes('naranja');
+                    <br>console.log(contiene);  // Salida: true
+                </p>
+            </div>
+            
+
+        </section>
+    </main>
+    <footer>
+        <div> pie de pagina </div>
+    </footer>
+
+    <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.5.2/dist/umd/popper.min.js"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+
+</body>

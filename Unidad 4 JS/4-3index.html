@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="4-3ObjetosLiterales.css">
+    <meta name="titulo que se ve en la descripcion del buscador" content="lo mismo">
+    <script  defer src="4-3ObjetosLiterales.js"></script><!-- aca se pone la ruta del JAVA SCRIPT-->
+    <!-- si usas la etiqueta defer te carga todo   el script-->
+     <!-- async tambien se puede usar pero no es recomendable -->
+
+    <title>4.3 Objetos Literales y su Relación  </title>
+</head>
+<body>
+    <header>
+        <h1> 4.3 Objetos Literales y su Relación </h1>
+        <nav>
+
+        </nav>
+    </header>
+    <main>
+        <section>
+            <h2>Introduccion  onjetos Lietarios</h2>
+            <div class="objetos">
+                <p class="parrafo">
+                    <br>un objeto literario es una coleccion  de pares 
+                    <br>entre {}(llaves) y cada uno es un claves que esta separada 
+                    <br>pordos puntos :
+                    <br>EJ:
+                    <br>const persona ={
+                    <br>    nombre: "juan",
+                    <br>    edad: 30,
+                    <br>    cuidad: "Neuquen"
+                    <br>};
+                </p>
+            </div>
+            <div class="objetos">
+                <h3>Diferencias con Arrays</h3>
+                <p>A diferencia de los array que se busca por lugar donde esta  en los objetos se busca por la clave</p>
+                <p class="parrafo">
+                    <br>Array
+                    <br>const colores = ["rojo", "verde", "azul"];
+                    <br>console.log(colores[0]); // Accede al primer elemento: "rojo"
+                    <br>
+                    <br>Objeto Literal
+                    <br>const semaforo = {
+                    <br>    rojo: "Detenerse",
+                    <br>    verde: "Avanzar",
+                    <br>    azul: "Cuidado"
+                    <br>};
+                    <br>console.log(semaforo.rojo); // Accede al valor de la clave 'rojo': "Detenerse"
+                </p>
+            </div>
+        </section>
+        <section>
+            <h2>Array de objetos</h2>
+            <div class="objetos">
+                <p class="parrafo">
+                        se usa para la combinacion de array con objetos literarios,
+                    <br>para  poder ingresar  varios objetos en el array y con un 
+                    <br>FOR los recorrer -> por consola se ve 
+                    <br>//Array de objetos
+                    <br>let arrayObjetos =[];
+
+                    <br>arrayObjetos.push({
+                    <br>    id:1, nombre:"producto 1"   
+                    <br>})
+                    <br>arrayObjetos.push({
+                    <br>    id:2, nombre:"producto 2"   
+                    <br>})
+                    <br>arrayObjetos.push({
+                    <br>    id:3, nombre:"producto 3"  
+                    <br>})
+
+                    <br>console.log(arrayObjetos);
+
+                    <br>for(let objeto of arrayObjetos){
+                    <br>    console.log(objeto.nombre);
+                    <br>}
+                </p>
+            </div>
+        </section>
+        <section>
+            <h2>ejemplos practicos</h2>
+            <div class="objetos">
+                <p class="parrafo">
+                    <h3>Agregar Objetos con push</h3> 
+                    <br>Para agregar nuevos objetros a un array, se utilizan metodo PUSH.
+                    <br>esto se usa cuando esta contruyendo una lista dinamicamente.
+                </p>
+                <p class="parrafo">
+                    <h3>2. Ordenar Objetos con sort</h3>
+                    El método sort puede ser personalizado para ordenar arrays de objetos basándose en alguna 
+                    <br>clave específica de los objetos.
+                    <br>usuarios.sort((a, b) => a.edad - b.edad);
+                    <br>console.log(usuarios);
+                    <br>// Resultado: [{ nombre: "Ana", edad: 25 }, { nombre: "Luis", edad: 30 }]
+                </p>
+            </div>
+            
+        </section>
+    </main>
+
+    <footer>
+        <div> pie de pagina </div>
+    </footer>
+
+    <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.5.2/dist/umd/popper.min.js"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+
+</body>

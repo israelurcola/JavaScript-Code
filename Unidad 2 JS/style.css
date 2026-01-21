@@ -1,0 +1,39 @@
+body{
+    background-color: bisque;
+    
+}
+h1.titulo{
+    margin-bottom: 20px;
+    text-align: center;
+    margin: 30px;
+}
+
+h2{
+    text-align: left;
+    margin-bottom: 40px;
+}
+div.promedioNota{
+    margin: 30px;
+    margin-bottom: 40px;
+    
+}
+.contenedor{
+    margin-top: 20px;
+}
+.resu{
+    margin-top: 20px;
+}
+.row{
+    margin-top: 20px;
+    margin: 30px;
+    
+
+}
+div.col-sm-12.col-md-6.col-lg-6{
+    
+
+}
+div.col-sm-12.col-md-6.col-lg-6{
+    
+
+}

@@ -1,0 +1,48 @@
+html, body{
+    height: 100%;
+    margin: 0;
+    background-color: antiquewhite;
+}
+body{
+    display: flex;
+    flex-direction: column;
+}
+main{
+    flex: 1;
+}
+h1{
+    text-align: center;
+    margin-top: 30px;
+    margin-bottom: 40px;
+}
+h2{
+    text-align: center;
+    margin-top: 30px;
+    margin-bottom: 30px;
+
+}
+.metodo{
+    text-align: left;
+    margin-left: 20px;
+}
+.metodoPush{
+    text-align: left;
+    margin-left: 20px;
+    margin-top: 30px;
+    margin-bottom: 30px;
+}
+.parrafo{
+    text-align: left;
+    margin-left: 20px;
+    margin-top: 30px;
+    margin-bottom: 30px;
+
+}
+
+
+
+footer{
+    text-align: center;
+    text-decoration-line: underline;
+    font-size:  20px;
+}

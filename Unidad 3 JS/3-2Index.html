@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="3-2CreacionFunciones.css">
+    <meta name="titulo que se ve en la descripcion del buscador" content="lo mismo">
+    <script  defer src="3-2CreacionFunciones.js"></script><!-- aca se pone la ruta del JAVA SCRIPT-->
+    <!-- si usas la etiqueta defer te carga todo   el script-->
+     <!-- async tambien se puede usar pero no es recomendable -->
+
+    <title>Unidad 3  Creacion y uso de funciones </title>
+</head>
+<body>
+    <header>
+        <h1>Unidad 3  Creacion y uso de funciones </h1>
+        <nav>
+
+        </nav>
+    </header>
+    <main>
+        <section class="saludar">
+            <div class="hola"> A quein deseas saludar escribe su nombre : </div>
+            <input type="text" id="nombre" placeholder="Escribe su nombre">
+            <button onclick="saludar()"> Saludar </button>
+            <div id="resultado">     </div>
+        </section>
+        <section class="multa">
+            <h2>multa por  dias de retraso </h2>
+            <div class=""> cuantos dias fueronde retrso</div>
+            <input type="number" id="dias" placeholder="escribe la cantidad de dias">
+            <button onclick="calcularMulta()">calcular</button>
+            <div id="multaResultado"></div>
+        </section>
+    </main>
+    <footer>
+        <div> pie de pagina </div>
+    </footer>
+
+
+    
+    <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.5.2/dist/umd/popper.min.js"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+
+</body>
+</html>
