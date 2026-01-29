@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="6-1FuncionesOrdenSuperior.css">
+    <meta name="titulo que se ve en la descripcion del buscador" content="lo mismo">
+    <script  defer src="6-1FuncionesOrdenSuperior.js"></script><!-- aca se pone la ruta del JAVA SCRIPT-->
+    <!-- si usas la etiqueta defer te carga todo   el script-->
+     <!-- async tambien se puede usar pero no es recomendable -->
+
+    <title>6.1 Funciones del orden superior </title>
+</head>
+<body>
+    <header>
+        <h1>6.1 Funciones del orden superior</h1>
+        <nav>
+
+        </nav>
+    </header>
+    <main>
+        <section>
+            <div class="objetos">
+                <h3>¿Qué son las funciones del orden superior? <br> -->mirar consola</h3>
+                <p class="prrafo">
+                Recibir funciones como parámetros
+                Una función de orden superior puede aceptar una o más funciones como parámetros. Esto permite que la función de orden superior pueda ejecutar la función pasada como argumento dentro de su propia lógica, permitiendo personalizar el comportamiento de esa función de acuerdo a las necesidades. 
+                <br><---------------> Ejemplo:
+                <br>
+                const numeros = [1, 2, 3, 4];
+
+                <br>function porCadaUno(array, fn) {
+                <br>    for (let i = 0; i < array.length; i++) {
+                <br>        fn(array[i]);
+                <br>    }
+                <br>}
+
+                <br>porCadaUno(numeros, console.log);
+                <br>// 1
+                <br>// 2
+                <br>// 3
+                <br>// 4
+                <br>En este ejemplo, la función porCadaUno recibe un array y una función (fn) como parámetros. Luego, itera sobre cada elemento del array y ejecuta la función pasada (console.log en este caso) sobre cada elemento.
+                </p>
+            </div>
+            <div class="objetos">
+                <h3>Retornar Funciones <br> --> mirar consola</h3>
+                <p class="parrafo">
+                    Retornar funciones
+                    Además de recibir funciones como parámetros, una función de orden superior puede devolver una nueva función. Esta técnica permite crear funciones más especializadas y configurables.
+                    <br>Ejemplo:
+                    function mayorQue(n) {
+                        <br>return function(m) {
+                            <br>return m > n;
+                        <br>}
+                    <br>}
+
+                    <br>let mayorQueDiez = mayorQue(10);
+
+                    <br>console.log(mayorQueDiez(12)); // true
+                    <br>console.log(mayorQueDiez(8));  // false
+                </p>
+            </div>
+            <div class="objetos">
+                <h3>Ejemplos de los videos</h3>
+                <p class="parrafos">
+                    Ver por consola ->>> <br>
+                    
+                </p>
+            </div>
+
+        </section>
+    </main>
+
+
+    <footer>
+        <div> pie de pagina </div>
+    </footer>
+
+    <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.5.2/dist/umd/popper.min.js"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+
+</body>
+</html>
