@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="5-4JsonAlmacenamiento.css">
+    <meta name="titulo que se ve en la descripcion del buscador" content="lo mismo">
+    <script  defer src="5-4JsonAlmacenamiento.js"></script><!-- aca se pone la ruta del JAVA SCRIPT-->
+    <!-- si usas la etiqueta defer te carga todo   el script-->
+     <!-- async tambien se puede usar pero no es recomendable -->
+
+    <title> 5.4 JSON y Almacenamiento de Objetos </title>
+</head>
+<body>
+    <header>
+        <h1>5.4 JSON y Almacenamiento de Objetos</h1>
+        <nav>
+
+        </nav>
+    </header>
+    <main>
+        <section class="ejemplo">
+            <div class="objetos">
+                <h3>JSON y Almacenamiento de Objetos</h3>
+                <p class="parrafo">
+                    Ejemplo práctico
+                    Supongamos que quieres almacenar un objeto de usuario en 
+                    localStorage para mantener al usuario logueado entre sesiones.
+                    <br>
+                    <br>
+                    // Objeto usuario   
+                    <br>
+                    <br>const usuario = {
+                    <br>  id: "1234",
+                    <br>  nombre: "Juan",
+                    <br>  correo: "juan@example.com"
+                    <br>};
+
+                    <br>// Convertir el objeto usuario a una cadena JSON para almacenamiento
+                    <br>localStorage.setItem('usuario', JSON.stringify(usuario));
+
+                    <br>// Recuperar el objeto usuario de localStorage y convertirlo de nuevo a un objeto JavaScript
+                    <br>const usuarioAlmacenado = JSON.parse(localStorage.getItem('usuario'));
+
+                    <br>console.log(usuarioAlmacenado);
+                </p>
+            </div>
+            <div class="objetos">
+                <h3>Uso Práctico de JSON.parse</h3>
+                <p class="parrafo">
+                    Uso Práctico de JSON.parse
+                    Cuando almacenamos datos en localStorage o sessionStorage, estos datos deben ser cadenas. Si tenemos objetos JavaScript, primero los convertimos en una cadena JSON usando JSON.stringify(). Para revertir este proceso, utilizamos JSON.parse().
+                    <br>
+                    Ejemplo Práctico:
+                    <br>
+                    // Supongamos que este es el carrito de compras del usuario
+                    <br>const carrito = {
+                        <br>items: [
+                            <br>{ id: 1, producto: "Libro", cantidad: 2, precio: 15.00 },
+                            <br>{ id: 2, producto: "Lápiz", cantidad: 10, precio: 1.50 }
+                        <br>]
+                    <br>};
+
+                    <br>// Convertimos el objeto carrito en una cadena JSON y lo almacenamos
+                    <br>localStorage.setItem('carrito', JSON.stringify(carrito));
+
+                    <br>// Recuperamos la cadena JSON del almacenamiento y la convertimos de nuevo a un objeto JavaScript
+                    <br>const carritoAlmacenado = JSON.parse(localStorage.getItem('carrito'));
+
+                    <br>// Ahora podemos acceder y manipular los datos del carrito como un objeto JavaScript
+                    <br>console.log(`Total de productos: ${carritoAlmacenado.items.length}`);
+                </p>
+
+            </div>
+            <div class="objetos">
+                <h3>Concluciones</h3>
+                <p class="parrafo">
+                    Conclusiones
+                    El uso de JSON.parse() es crucial para aplicaciones que dependen del almacenamiento local para gestionar 
+                    estados o configuraciones entre sesiones. Facilita la manipulación de datos estructurados y mejora la 
+                    eficiencia de las aplicaciones web modernas.
+                </p>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <div> pie de pagina </div>
+    </footer>
+   <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.5.2/dist/umd/popper.min.js"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+
+</body>
+</html

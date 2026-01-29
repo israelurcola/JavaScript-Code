@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="5-3LocalStoragerecuperarEliminar.css">
+    <meta name="titulo que se ve en la descripcion del buscador" content="lo mismo">
+    <script  defer src="5-3LocalStoragerecuperarEliminar.js"></script><!-- aca se pone la ruta del JAVA SCRIPT-->
+    <!-- si usas la etiqueta defer te carga todo   el script-->
+     <!-- async tambien se puede usar pero no es recomendable -->
+
+    <title> 5.3 LocalStorage: Recuperar y eliminar </title>
+</head>
+<body>
+    <header>
+        <h1>5.3 LocalStorage: Recuperar y eliminar</h1>
+        <nav>
+
+        </nav>
+    </header>
+    <main>
+        <section class="AlmacenamientoRecuperacion">
+            <div class="objeto">
+                <h3>Almacenamiento y recuperacion da datos</h3>
+                <p class="parrafo">
+                    let nombre ="ACHE";
+                    <br>let edad =40;
+                    <br>localStorage.setItem("nombreDelaPersona",nombre);
+                    <br>localStorage.setItem("edadDeLaPersona",edad);
+                    <br>let nombreRecuperado=localStorage.getItem("nombreDelaPersona");
+                    <br>console.log(nombreRecuperado);
+                    <br>let recuperarEdad= parseInt(localStorage.getItem("edadDeLaPersona"));
+                    <br>console.log(recuperarEdad);                    
+                </p>
+
+            </div>
+        </section>
+        <section class="eliminacion">
+            <div class="objeto">
+                <h3>Eliminación de Datos en localStorage y sessionStorage</h3>
+                <p class="parrafo">
+                    removeItem es un método que permite eliminar un 
+                    <br>ítem específico del almacenamiento, utilizando la clave del dato que deseas eliminar.
+                    <br>Sintaxis básica:
+                    <br>localStorage.removeItem('clave');
+                    <br>sessionStorage.removeItem('clave');             
+                </p>
+            </div>
+            <div class="objeto">
+                <h3>Uso de clear para eliminar todos los datos</h3>
+                <p class="parrafo">
+                    <br>El método clear elimina todos los datos almacenados en localStorage o 
+                    <br>sessionStorage, sin distinción de claves o valores. Este método es radical
+                    <br>y útil cuando deseas limpiar completamente el almacenamiento para el dominio dado.
+                    <br>Sintaxis básica:
+                    <br>localStorage.clear();
+                    <br>sessionStorage.clear();
+                    <br><---------------> Ejemplo de uso:
+                    <br>Para eliminar todos los datos guardados en localStorage:
+                    <br>localStorage.clear();
+                    <br>Para eliminar todos los datos en sessionStorage, especialmente útil cuando 
+                    <br>una sesión de navegador se cierra y quieres asegurar que no queden datos residuales:
+                    <br>sessionStorage.clear();
+                </p>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <div> pie de pagina </div>
+    </footer>
+</body>
+</html>
